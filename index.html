@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam's World (archive, 2003–2009)</title>
+<style>
+  body { margin: 0; background: #00f090; font-family: Verdana, Arial, sans-serif; color: #111; }
+  .note { background: #fff; border-bottom: 3px solid #ff3cb4; padding: 10px 16px; font-size: 13px; line-height: 1.5; }
+  .note a { color: #c0007a; overflow-wrap: anywhere; }
+  .front { display: block; max-width: 1024px; margin: 0 auto; }
+  .front img { width: 100%; height: auto; display: block; }
+  .contents { max-width: 760px; margin: 0 auto 40px; padding: 0 16px; }
+  h2 { font-size: 16px; text-transform: uppercase; letter-spacing: 1px; margin: 28px 0 8px; }
+  ul { margin: 0; padding-left: 20px; columns: 2; column-gap: 32px; }
+  li { margin: 4px 0; break-inside: avoid; }
+  a { color: #111; }
+  @media (max-width: 560px) { ul { columns: 1; } }
+</style>
+</head>
+<body>
+
+<p class="note">
+  <strong>Archive.</strong> This is Sam Rees's first website, samsworld.org.uk, made between 2003 and 2009 and restored from a backup in 2026.
+  The pages are as they were; only a few links were changed so they work here, and some images were already missing.
+  The front page below is rebuilt from its original image. Newer work: <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/">ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk</a>.
+</p>
+
+<div class="front">
+  <img src="0FRONTpage.jpg" usemap="#front" alt="Sam's World: Things on Strings, a slug, a duck on a stick and a tin of cow" width="1024" height="768">
+  <map name="front">
+    <area shape="rect" coords="60,255,215,680" href="strings.html" alt="Things on Strings">
+    <area shape="rect" coords="300,350,545,530" href="jotters.html" alt="Jots">
+    <area shape="rect" coords="600,305,735,660" href="ducks.html" alt="Ducks">
+    <area shape="rect" coords="795,345,955,590" href="tins.html" alt="Animals in tins">
+  </map>
+</div>
+
+<div class="contents">
+  <h2>Everything on the site</h2>
+  <ul>
+    <li><a href="jotters.html">Jots</a> (the comic books)</li>
+    <li><a href="jots.html">Essential Jots</a></li>
+    <li><a href="strings.html">Things on Strings</a></li>
+    <li><a href="ducks.html">Ducks</a></li>
+    <li><a href="tins.html">Animals in their own fluids</a></li>
+    <li><a href="tins2.html">More tins</a></li>
+    <li><a href="PYO.html">Print your own: never be poor again</a></li>
+    <li><a href="PYOwrap.html">Print your own wrapping paper</a></li>
+    <li><a href="calendar.html">Print your own cleaning ladies calendar</a></li>
+    <li><a href="thingstodo.html">Print your own things-to-do lists</a></li>
+    <li><a href="leoDcaprioALL.html">Print your own Leonardo DiCaprio badges</a></li>
+    <li><a href="cards.html">Cards for dads and other people too</a></li>
+    <li><a href="tshirts.html">T-shirts</a></li>
+    <li><a href="feeteaters/feetmain.html">Feet eaters</a></li>
+    <li><a href="gymnastics/gymneck.html">Gymnastics</a></li>
+    <li><a href="rubish.html">Rubbish</a></li>
+    <li><a href="yak.html">Yak</a></li>
+  </ul>
+</div>
+
+<script>
+  // Keep the clickable areas lined up when the front image is shown smaller than 1024px (phones).
+  (function () {
+    var img = document.querySelector('.front img');
+    var areas = Array.prototype.slice.call(document.querySelectorAll('map[name="front"] area'));
+    var original = areas.map(function (a) { return a.coords.split(',').map(Number); });
+    function scale() {
+      var k = img.clientWidth / 1024;
+      areas.forEach(function (a, i) { a.coords = original[i].map(function (n) { return Math.round(n * k); }).join(','); });
+    }
+    window.addEventListener('resize', scale);
+    if (img.complete) scale(); else img.addEventListener('load', scale);
+  })();
+</script>
+</body>
+</html>
