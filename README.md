@@ -16,4 +16,4 @@ An archive of **samsworld.org.uk**, Sam Rees's first website, made between 2003 
 
 Drawings, comics and text by Sam Rees, shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Found photographs and pictures of other people used in the collages belong to their owners and are not covered by that licence.
 
-Newer work: [ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/)
+Newer work (2006–2018): [ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk](https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/)
