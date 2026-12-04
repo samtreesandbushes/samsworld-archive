@@ -7,11 +7,11 @@
 <style>
   body { margin: 0; background: #000; font-family: Verdana, Arial, sans-serif; color: #999; font-size: 12px; line-height: 1.5; }
   a { color: #ccc; }
-  .note { max-width: 1024px; margin: 0 auto; padding: 10px 16px; box-sizing: border-box; }
+  .note { max-width: 686px; margin: 0 auto; padding: 10px 16px; box-sizing: border-box; }
   .note a { overflow-wrap: anywhere; }
-  .front { max-width: 1024px; margin: 0 auto; }
+  .front { max-width: 686px; margin: 0 auto; }
   .front img { width: 100%; height: auto; display: block; }
-  .unlinked { max-width: 1024px; margin: 0 auto; padding: 16px 16px 40px; box-sizing: border-box; }
+  .unlinked { max-width: 686px; margin: 0 auto; padding: 16px 16px 40px; box-sizing: border-box; }
   .unlinked ul { list-style: none; margin: 4px 0 0; padding: 0; }
   .unlinked li { display: inline; }
   .unlinked li:not(:last-child)::after { content: " · "; }
@@ -24,12 +24,14 @@
 </p>
 
 <div class="front">
-  <img src="0FRONTpage.jpg" usemap="#front" alt="Sam's World: Things on Strings, a slug, a duck on a stick and a tin of cow" width="1024" height="768">
+  <img src="index.jpg" usemap="#front" alt="Sam's World, in space: Things on Strings, Jots, a tin of animals, bits on sticks, cards for dad, a contact phone box and P.Y.O." width="686" height="600">
   <map name="front">
-    <area shape="rect" coords="60,255,215,680" href="strings.html" alt="Things on Strings">
-    <area shape="rect" coords="300,350,545,530" href="jotters.html" alt="Jots">
-    <area shape="rect" coords="600,305,735,660" href="ducks.html" alt="Ducks">
-    <area shape="rect" coords="795,345,955,590" href="tins.html" alt="Animals in tins">
+    <area shape="rect" coords="55,90,165,355" href="strings.html" alt="Things on Strings">
+    <area shape="rect" coords="310,220,420,342" href="jotters.html" alt="Jots">
+    <area shape="rect" coords="535,170,640,312" href="tins.html" alt="Animals">
+    <area shape="rect" coords="185,305,510,412" href="ducks.html" alt="Bits on sticks">
+    <area shape="rect" coords="42,418,172,558" href="cards.html" alt="Cards for dad">
+    <area shape="rect" coords="525,398,652,572" href="PYO.html" alt="P.Y.O. (print your own)">
   </map>
 </div>
 
@@ -38,28 +40,23 @@
   <ul>
     <li><a href="jots.html">Essential Jots</a></li>
     <li><a href="tins2.html">More tins</a></li>
-    <li><a href="PYO.html">Print your own: never be poor again</a></li>
-    <li><a href="PYOwrap.html">Wrapping paper</a></li>
-    <li><a href="calendar.html">Cleaning ladies calendar</a></li>
-    <li><a href="thingstodo.html">Things-to-do lists</a></li>
-    <li><a href="leoDcaprioALL.html">Leonardo DiCaprio badges</a></li>
-    <li><a href="cards.html">Cards for dads</a></li>
     <li><a href="tshirts.html">T-shirts</a></li>
     <li><a href="feeteaters/feetmain.html">Feet eaters</a></li>
     <li><a href="gymnastics/gymneck.html">Gymnastics</a></li>
     <li><a href="rubish.html">Rubbish</a></li>
     <li><a href="yak.html">Yak</a></li>
   </ul>
+  <p><a href="earlier-front.html">An earlier front page</a> (February 2009)</p>
 </div>
 
 <script>
-  // Keep the clickable areas lined up when the front image is shown smaller than 1024px (phones).
+  // Keep the clickable areas lined up when the front image is shown smaller than 686px (phones).
   (function () {
     var img = document.querySelector('.front img');
     var areas = Array.prototype.slice.call(document.querySelectorAll('map[name="front"] area'));
     var original = areas.map(function (a) { return a.coords.split(',').map(Number); });
     function scale() {
-      var k = img.clientWidth / 1024;
+      var k = img.clientWidth / 686;
       areas.forEach(function (a, i) { a.coords = original[i].map(function (n) { return Math.round(n * k); }).join(','); });
     }
     window.addEventListener('resize', scale);

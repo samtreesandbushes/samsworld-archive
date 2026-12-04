@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam's World, earlier front page</title>
+<style>
+  body { margin: 0; background: #000; font-family: Verdana, Arial, sans-serif; color: #999; font-size: 12px; line-height: 1.5; }
+  a { color: #ccc; }
+  .note { max-width: 1024px; margin: 0 auto; padding: 10px 16px; box-sizing: border-box; }
+  .note a { overflow-wrap: anywhere; }
+  .front { max-width: 1024px; margin: 0 auto; }
+  .front img { width: 100%; height: auto; display: block; }
+  .unlinked { max-width: 1024px; margin: 0 auto; padding: 16px 16px 40px; box-sizing: border-box; }
+  .unlinked ul { list-style: none; margin: 4px 0 0; padding: 0; }
+  .unlinked li { display: inline; }
+  .unlinked li:not(:last-child)::after { content: " · "; }
+</style>
+</head>
+<body>
+
+<p class="note">
+  <strong>Sam's first website</strong>, samsworld.org.uk: an earlier front page, February 2009. Newer work: <a href="https://www.ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk/">ififoundafrozentimewarpidputitinthemicrowaveatyourhouse.co.uk</a>.
+</p>
+
+<div class="front">
+  <img src="0FRONTpage.jpg" usemap="#front" alt="Sam's World: Things on Strings, a slug, a duck on a stick and a tin of cow" width="1024" height="768">
+  <map name="front">
+    <area shape="rect" coords="60,255,215,680" href="strings.html" alt="Things on Strings">
+    <area shape="rect" coords="300,350,545,530" href="jotters.html" alt="Jots">
+    <area shape="rect" coords="600,305,735,660" href="ducks.html" alt="Ducks">
+    <area shape="rect" coords="795,345,955,590" href="tins.html" alt="Animals in tins">
+  </map>
+</div>
+
+<div class="unlinked"><a href="index.html">Back to the later front page</a></div>
+
+<script>
+  // Keep the clickable areas lined up when the front image is shown smaller than 1024px (phones).
+  (function () {
+    var img = document.querySelector('.front img');
+    var areas = Array.prototype.slice.call(document.querySelectorAll('map[name="front"] area'));
+    var original = areas.map(function (a) { return a.coords.split(',').map(Number); });
+    function scale() {
+      var k = img.clientWidth / 1024;
+      areas.forEach(function (a, i) { a.coords = original[i].map(function (n) { return Math.round(n * k); }).join(','); });
+    }
+    window.addEventListener('resize', scale);
+    if (img.complete) scale(); else img.addEventListener('load', scale);
+  })();
+</script>
+</body>
+</html>
