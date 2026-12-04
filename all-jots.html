@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Every Jots page</title>
+<style>
+  body{margin:0;background:#ffff00;font:13px/1.5 Verdana,Arial,sans-serif;color:#111}
+  main{max-width:573px;margin:0 auto;padding:16px}
+  .menu img{width:100%;height:auto;display:block}
+  .more{margin:14px 0} .more a{color:#111;margin-right:12px}
+  #viewer{position:fixed;inset:0;background:rgb(0 0 0/.85);display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;z-index:5}
+  #viewer.on{display:flex}
+  #viewer img{max-width:92vw;max-height:78vh;background:#fff;cursor:e-resize}
+  #viewer .bar{color:#fff;display:flex;gap:16px;align-items:center}
+  #viewer button{font:600 14px Verdana,sans-serif;padding:8px 14px;border:0;background:#fff;cursor:pointer}
+</style></head><body><main>
+<p><a href="under-the-stairs.html">Back under the stairs</a></p>
+<div class="menu"><img src="JOTTERS.jpg" usemap="#jm" width="573" height="451" alt="Jots menu"><map name="jm">
+    <area shape="rect" coords="121,19,219,141" href="#jots-1" data-n="1" alt="Jots 1">
+    <area shape="rect" coords="231,19,326,142" href="#jots-2" data-n="2" alt="Jots 2">
+    <area shape="rect" coords="343,20,440,144" href="#jots-3" data-n="3" alt="Jots 3">
+    <area shape="rect" coords="11,163,108,287" href="#jots-4" data-n="4" alt="Jots 4">
+    <area shape="rect" coords="126,165,222,286" href="#jots-5" data-n="5" alt="Jots 5">
+    <area shape="rect" coords="239,162,335,287" href="#jots-6" data-n="6" alt="Jots 6">
+    <area shape="rect" coords="348,161,445,285" href="#jots-7" data-n="7" alt="Jots 7">
+    <area shape="rect" coords="461,160,557,283" href="#jots-8" data-n="8" alt="Jots 8">
+    <area shape="rect" coords="14,304,111,428" href="#jots-9" data-n="9" alt="Jots 9">
+    <area shape="rect" coords="128,304,226,428" href="#jots-10" data-n="10" alt="Jots 10">
+    <area shape="rect" coords="244,304,341,429" href="#jots-11" data-n="11" alt="Jots 11">
+    <area shape="rect" coords="354,302,452,427" href="#jots-12" data-n="12" alt="Jots 12">
+    <area shape="rect" coords="469,304,564,429" href="#jots-13" data-n="13" alt="Jots 13">
+</map></div>
+<p class="more">Never on the menu: <a href="#jots-14" data-n="14">Jots 14</a><a href="#jots-15" data-n="15">Jots 15</a><a href="#jots-16" data-n="16">Jots 16</a></p>
+<p>Every page in the backup, including the ones the old site skipped. Click a picture to turn the page.</p>
+</main>
+<div id="viewer" role="dialog" aria-label="Jots"><img id="pg" alt=""><div class="bar"><button id="prev">Back</button><span id="count"></span><button id="next">Next</button><button id="close">Close</button></div></div>
+<script>
+const ISSUES={"1": ["j1/front1.jpg", "j1/2.jpg", "j1/3.jpg", "j1/4.jpg", "j1/5.jpg", "j1/6.jpg", "j1/7.jpg", "j1/8.jpg", "j1/9.jpg", "j1/91.jpg", "j1/92.jpg", "lost.svg", "j1/94.jpg"], "2": ["j2/fr2.jpg", "j2/1.jpg", "j2/2.jpg", "j2/3.jpg", "j2/4.jpg", "j2/5.jpg", "j2/6.jpg", "j2/7.jpg", "j2/8.jpg", "j2/9.jpg"], "3": ["J3/fr3.jpg", "J3/a.jpg", "J3/b.jpg", "J3/c.jpg", "J3/d.jpg", "J3/e.jpg", "J3/h.jpg", "J3/i.jpg", "J3/f.jpg", "J3/g.jpg"], "4": null, "5": null, "6": ["j6/fr6.jpg", "j6/a.jpg", "j6/b.jpg", "j6/c.jpg", "j6/d.jpg", "j6/e.jpg", "j6/f.jpg", "j6/g.jpg", "j6/i.jpg", "j6/h.jpg", "j6/z.jpg"], "7": ["j7/fr7.jpg", "j7/a.jpg", "j7/c.jpg", "j7/d.jpg", "j7/e.jpg", "j7/f.jpg", "j7/s.jpg", "j7/t.jpg", "j7/v.jpg", "j7/w.jpg", "j7/x.jpg", "j7/z.jpg"], "8": ["j8/FRONT8.jpg", "lost.svg", "j8/f.jpg", "j8/g.jpg", "j8/k.jpg", "lost.svg", "j8/m.jpg", "j8/n.jpg", "j8/o.jpg"], "9": null, "10": null, "11": ["j11/fr11.jpg", "j11/a.jpg", "j11/b.jpg", "j11/f.jpg", "j11/g.jpg", "j11/h.jpg", "j11/X.jpg", "j11/Y.jpg", "j11/Z.jpg"], "12": ["j12/fr12.jpg", "j12/A.jpg", "j12/B.jpg", "j12/C.jpg", "j12/D.jpg", "j12/E.jpg", "j12/F.jpg", "j12/G.jpg", "j12/H.jpg", "j12/I.jpg", "j12/J.jpg"], "13": ["j13/fr13.jpg", "j13/a.jpg", "j13/b.jpg", "j13/c.jpg", "j13/d.jpg", "j13/e.jpg", "j13/f.jpg", "j13/g.jpg", "j13/z.jpg"], "14": ["j14/fr14.jpg", "j14/2.jpg", "j14/3.jpg", "j14/4.jpg"], "15": ["j15/fr15.jpg", "j15/2.jpg", "j15/3.jpg", "j15/4.jpg", "j15/5.jpg"], "16": ["j16/fr16.jpg", "j16/2.jpg", "j16/3.jpg"]};
+let cur=null,i=0;
+const v=document.getElementById('viewer'),img=document.getElementById('pg'),count=document.getElementById('count');
+function show(){const p=ISSUES[cur];if(!p){img.src='lost.svg';count.textContent='Jots '+cur+' was lost';return}img.src=p[i];count.textContent='Jots '+cur+' · page '+(i+1)+' of '+p.length}
+function open(n){cur=n;i=0;v.classList.add('on');show()}
+function step(d){const p=ISSUES[cur];if(!p)return;i=(i+d+p.length)%p.length;show()}
+document.querySelectorAll('[data-n]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.n)}));
+img.addEventListener('click',()=>step(1));
+document.getElementById('next').onclick=()=>step(1);document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('close').onclick=()=>v.classList.remove('on');
+document.addEventListener('keydown',e=>{if(!v.classList.contains('on'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);if(e.key==='Escape')v.classList.remove('on')});
+// keep the map lined up on narrow screens
+(function(){const im=document.querySelector('.menu img'),as=[...document.querySelectorAll('area')],o=as.map(a=>a.coords.split(',').map(Number));function sc(){const k=im.clientWidth/573;as.forEach((a,j)=>a.coords=o[j].map(n=>Math.round(n*k)).join(','))}addEventListener('resize',sc);im.complete?sc():im.addEventListener('load',sc)})();
+</script></body></html>
