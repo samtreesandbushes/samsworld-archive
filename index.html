@@ -61,6 +61,18 @@
     window.addEventListener('resize', scale);
     if (img.complete) scale(); else img.addEventListener('load', scale);
   })();
+
+  // Under the stairs: tap the pink phone box three times, quickly.
+  (function () {
+    var img = document.querySelector('.front img'), taps = 0, timer;
+    img.addEventListener('click', function (e) {
+      var r = img.getBoundingClientRect(), k = img.clientWidth / 686;
+      var x = (e.clientX - r.left) / k, y = (e.clientY - r.top) / k;
+      if (x < 312 || x > 384 || y < 428 || y > 584) return;
+      taps++; clearTimeout(timer); timer = setTimeout(function () { taps = 0; }, 1200);
+      if (taps >= 3) location.href = 'under-the-stairs.html';
+    });
+  })();
 </script>
 </body>
 </html>
