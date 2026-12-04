@@ -10,7 +10,7 @@ An archive of **samsworld.org.uk**, Sam Rees's first website, made between 2003 
 - The original front page's HTML was overwritten in 2010, but its picture survived (`index.jpg`, March 2009). `index.html` rebuilds it with clickable areas over the original artwork, plus links to the sections no other page links to. The contact phone box is left unlinked. An earlier front page from February 2009 is kept as `earlier-front.html`.
 - Links in `strings.html` that pointed at the old domain were made relative so they work here.
 - Left out: the site's old online shop software, server configuration and FrontPage files, and the contact page.
-- Already missing in the backup: Jots issues 4, 5, 9 and 10, and a few pictures (three Jots pages, the duck, the wrapping paper, the calendar, two Things on Strings pages and the elephant's label). Their links now open a small "lost" note or marker instead of a broken image. The fur birthday card on the cards page was missing too and has been restored from the same picture on the later website.
+- Already missing in the backup: Jots issues 4, 5, 9 and 10, and a few pictures (three Jots pages, which are now simply skipped, the duck, the wrapping paper, the calendar, two Things on Strings pages and the elephant's label). Their links now open a small "lost" note or marker instead of a broken image. The fur birthday card on the cards page was missing too and has been restored from the same picture on the later website.
 - Small fixes so pages work: the T-shirts page was an empty file and now shows the T-shirt drawing; a mistyped feet eater link, the Extinct Dog image, the Things on Strings menu image and the last page of Jots 2 now point at files that exist.
 
 ## Credits
