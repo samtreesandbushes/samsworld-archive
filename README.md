@@ -2,6 +2,8 @@
 
 An archive of **samsworld.org.uk**, Sam Rees's first website, made between 2003 and 2006: Jots comics, Things on Strings, animals in their own fluids, print-your-own calendars and wrapping paper, cards for dads, and more. Restored from a backup in 2026.
 
+[![The Sam's World front page: Things on Strings, Jots, a can of Animals, Bits on Sticks, Cards for Dad, a contact phone box and P.Y.O., collaged over a starfield](index.jpg)](https://samtreesandbushes.github.io/samsworld-archive/)
+
 **Browse it:** [samtreesandbushes.github.io/samsworld-archive](https://samtreesandbushes.github.io/samsworld-archive/)
 
 ## What's here, and what was changed
